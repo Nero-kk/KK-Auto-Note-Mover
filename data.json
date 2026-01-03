@@ -1,0 +1,81 @@
+{
+  "trigger_auto_manual": "Automatic",
+  "use_regex_to_check_for_tags": false,
+  "statusBar_trigger_indicator": true,
+  "folder_tag_pattern": [
+    {
+      "folder": "Atlas/Dots/Concepts",
+      "tag": "#Concepts",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Methods",
+      "tag": "#Methods",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Sources/Books",
+      "tag": "#Sources/Books",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Sources/Cursor AI",
+      "tag": "#Sources/CursorAI",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Maps",
+      "tag": "#Map",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Sources/Games",
+      "tag": "#Sources/Games",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Sources/Clippings",
+      "tag": "#Sources/Clippings",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Sources/English",
+      "tag": "#Sources/English",
+      "pattern": ""
+    },
+    {
+      "folder": "Atlas/Dots/Sources/Obsidian",
+      "tag": "#Sources/Obsidian",
+      "pattern": ""
+    },
+    {
+      "folder": "Calendar/Logs/Medical logs",
+      "tag": "#Medical",
+      "pattern": ""
+    }
+  ],
+  "use_regex_to_check_for_excluded_folder": false,
+  "excluded_folder": [
+    {
+      "folder": "x/Templates"
+    },
+    {
+      "folder": "x/Attachment"
+    },
+    {
+      "folder": "x/API Key"
+    },
+    {
+      "folder": "x/Setting"
+    }
+  ],
+  "excluded_tags": "",
+  "auto_create_folder": true,
+  "dry_run_mode": false,
+  "last_move_record": {
+    "from": "Calendar/Notes/2025-12-26(금).md",
+    "to": "Calendar/Notes/2025-12/2025-12-26(금).md"
+  },
+  "calendar_date_format": "YYYY-MM-DD(ddd)",
+  "calendar_note_location": "Calendar/Notes"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kk-auto-note-mover",
+  "name": "KK-Auto Note Mover",
+  "version": "1.3.0",
+  "minAppVersion": "0.15.0",
+  "description": "규칙에 따른 자동 노트 이동 및 캘린더 날짜별 자동 분류 기능을 제공합니다. (Author: Nero-kk | Support: https://buymeacoffee.com/nerokk)",
+  "author": "Nero-kk",
+  "authorUrl": "https://github.com/Nero-kk",
+  "fundingUrl": "https://buymeacoffee.com/nerokk",
+  "isDesktopOnly": false
+}
